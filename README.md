@@ -33,5 +33,5 @@ Software engineer focused on systems programming, embedded firmware, and low-lev
 ---
 
 ### 📈 GitHub Stats
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Flame25&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=Flame25&show_icons=true&include_all_commits=true&theme=dark_github)
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Flame25&layout=compact&langs_count=4&theme=transparent)](https://github-stats-extended.vercel.app/api/top-langs?username=Flame25&layout=compact&langs_count=4&theme=transparent)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=chrisrch&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=chrisrch&show_icons=true&include_all_commits=true&theme=dark_github)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=chrisrch&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=chrisrch&langs_count=4&theme=dark_github)
